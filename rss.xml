@@ -6,63 +6,49 @@
     <atom:link href="https://pyonline.github.io/xiaomi-news/rss.xml" rel="self" type="application/rss+xml"/>
     <description>每日自动聚合的小米（Xiaomi）最新新闻</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0800</lastBuildDate>
     <generator>xiaomi-news skill</generator>
     <item>
-      <title>小米18标准版今晚19:00发布：卢伟冰称4999元起“确实做不到”，价格成最大悬念</title>
-      <link>https://finance.sina.com.cn/tech/discovery/2026-12-10/doc-inkcqzns9685128.shtml</link>
-      <guid isPermaLink="true">https://finance.sina.com.cn/tech/discovery/2026-12-10/doc-inkcqzns9685128.shtml</guid>
+      <title>雷军缺席小米18发布会现场称在汽车工厂开会，冲上微博热搜</title>
+      <link>https://news.qq.com/rain/a/20261211A07T9R00</link>
+      <guid isPermaLink="true">https://news.qq.com/rain/a/20261211A07T9R00</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
+      <description>腾讯新闻/IT时代网：小米创始人雷军发文称，12月10日在小米汽车工厂开会，来不及赶到小米18发布会现场，准备在线观看直播。此前雷军已微博预热小米18标准版影像升级、徕卡2亿超大底潜望长焦。话题#雷军来不及赶到小米18发布会现场#冲上微博热搜。</description>
+    </item>
+    <item>
+      <title>卢伟冰：小米18开售4小时销量超上代同期28小时，雷军发文&quot;加油&quot;</title>
+      <link>https://www.163.com/dy/article/LDRTHI8T0511B8LM.html</link>
+      <guid isPermaLink="true">https://www.163.com/dy/article/LDRTHI8T0511B8LM.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
+      <description>网易/IT之家：12月11日上午，小米总裁卢伟冰发微博称小米18开售4小时销量已超过上代同期28小时，小米方面确认截至12月10日销量同比上代同期增长100%。雷军随后用小米18发微博称&quot;加油!感谢米粉朋友们支持!&quot;，评论区大量用户晒下单截图。</description>
+    </item>
+    <item>
+      <title>雷军公布小米汽车用料：全系应用2200MPa超强钢，4款车高强度钢+铝合金占比均超90%</title>
+      <link>https://news.qq.com/rain/a/20261211A05V2F00</link>
+      <guid isPermaLink="true">https://news.qq.com/rain/a/20261211A05V2F00</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
+      <description>腾讯新闻/快科技：12月11日雷军发文披露，小米与育材堂共建的&quot;先进材料与集成部件联合创新中心&quot;近日完成签约揭牌。双方此前联合开发2200MPa、2400MPa小米超强钢，其中2200MPa已应用于小米汽车全系（新一代SU7、YU7、澎程全系），用于四门防撞梁与内嵌式防滚架。4款车高强度钢与铝合金合计占比均超90%，澎程N70最高达91.3%。</description>
+    </item>
+    <item>
+      <title>小米汽车公布双十二锁单礼：锁指定车型现车送1:18合金车模，最高999元</title>
+      <link>https://news.qq.com/rain/a/20261211A07TO500</link>
+      <guid isPermaLink="true">https://news.qq.com/rain/a/20261211A07TO500</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
+      <description>腾讯新闻/快科技：12月11日小米汽车公布双十二锁单礼活动：12月11日至20日锁单指定车型现车并于12月31日前完成提车，可获赠1:18合金车模，价值最高999元（SU7 Ultra尊享版）。适用SU7、YU7、SU7 Ultra及澎程N70全系现车。12月还推出多项购车权益，含首付7.99万元起、前2年0息等方案。</description>
+    </item>
+    <item>
+      <title>小米18标准版正式发布并开售：5499元起、国补到手4999元起，雷军缺席现场由卢伟冰主持</title>
+      <link>https://m.thepaper.cn/newsDetail_forward_34671724</link>
+      <guid isPermaLink="true">https://m.thepaper.cn/newsDetail_forward_34671724</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
-      <description>新浪财经/快科技：小米18标准版定档12月10日19:00发布、发布即开售。搭载2nm第六代骁龙8至尊版、6.4英寸直屏（0.99mm超窄四等边）、7250mAh金沙江电池，影像为首款在标准版配备大底潜望长焦的机型，徕卡双2亿（主摄光影猎人960+2亿大底潜望长焦）。卢伟冰称2nm旗舰补贴前最低售价为5699元，网友猜测的4999元起“确实做不到”，最终定价发布会揭晓。</description>
+      <description>澎湃新闻/齐鲁晚报：12月10日晚小米18旗舰新品发布会举行，小米18标准版正式发布并开售，定价5499元起（12+256GB）、国补到手价4999元起，比上代小米17首发价4499元提高1000元。搭载第六代骁龙8至尊版（2nm）、徕卡双2亿影像、7250mAh电池、6.4英寸直屏。雷军因在小米汽车工厂开会缺席现场，发布会在热搜，由卢伟冰主讲。同场发布小米AI眼镜Pro、Watch 6、手环11原神定制版等8款新品。</description>
     </item>
     <item>
-      <title>雷军入选《中国企业家》2026年度“25位影响力企业家”</title>
-      <link>https://www.huxiu.com/moment/1303931.html</link>
-      <guid isPermaLink="true">https://www.huxiu.com/moment/1303931.html</guid>
+      <title>小米集团-W 12月10日回购200万股耗资4860.58万港元，年内累计回购135.22亿港元</title>
+      <link>https://www.stcn.com/article/detail/4376040.html</link>
+      <guid isPermaLink="true">https://www.stcn.com/article/detail/4376040.html</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
-      <description>虎嗅/《中国企业家》：《中国企业家》杂志公布2026年度“25位影响力企业家”名单，小米集团创始人、董事长兼CEO雷军连续入选，同榜还有刘强东、梁文锋等。榜单介绍称小米汽车累计交付已达80万辆，计划2027年进入海外市场、首站为德国；雷军此前宣布小米未来五年将投入2000亿元用于研发，自研玄戒芯片取得新进展，小米机器人已进入汽车工厂试用。</description>
-    </item>
-    <item>
-      <title>雷军晒小米18标准版徕卡2亿大底潜望长焦模组，称长焦影像迎“史诗级加强”</title>
-      <link>https://finance.sina.cn/tech/2026-12-09/detail-inkcppmf6331402.d.html</link>
-      <guid isPermaLink="true">https://finance.sina.cn/tech/2026-12-09/detail-inkcppmf6331402.d.html</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
-      <description>新浪财经/IT之家：12月9日雷军晒出小米18标准版徕卡2亿大底潜望长焦镜头模组实拍图，并与前代小米15、小米14的长焦镜头对比，称标准版影像能力大升级、“长焦影像迎来史诗级加强”，搭载1/1.56″超大底潜望长焦，具备Pro级影像实力。</description>
-    </item>
-    <item>
-      <title>小米AI眼镜Pro定档12月10日：持续环境感知+眼动追踪，首发第一人称Vlog相机</title>
-      <link>https://www.163.com/dy/article/LDMS97P30511B8LM.html</link>
-      <guid isPermaLink="true">https://www.163.com/dy/article/LDMS97P30511B8LM.html</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
-      <description>网易/IT之家：小米智能生态官宣小米AI眼镜Pro将于12月10日晚7点发布。搭载超低功耗环境感知摄像头，可长时间感知周围环境，无需频繁唤醒小爱同学即可持续自然对话，功能按需启停且不留痕；支持眼动追踪“见你所见”。首发第一人称Vlog相机，1/2.75英寸大底、进光量提升69%、支持4K录制与AI自适应防抖，整机约40g，提供半圆小框与D型方框两种框型。</description>
-    </item>
-    <item>
-      <title>原特斯拉中国区总经理孔艳双出任小米汽车销交服部零售运营部负责人</title>
-      <link>https://stock.10jqka.com.cn/20261209/c682696788.shtml</link>
-      <guid isPermaLink="true">https://stock.10jqka.com.cn/20261209/c682696788.shtml</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
-      <description>同花顺/界面新闻：12月9日小米汽车方面确认，特斯拉中国区域原总经理孔艳双出任小米汽车销交服部零售运营部负责人，向销交服部总经理夏志国汇报。孔艳双曾任特斯拉中国华南大区总经理、中国区域总经理，长期负责区域销售管理与渠道网络布局，2026年3月入职小米。此前宋钢、迪特尔·洛伦茨等特斯拉背景高管已陆续加入，小米汽车在制造、体系运营、零售运营等环节形成“特斯拉系”管理团队，相关话题冲上热搜。</description>
-    </item>
-    <item>
-      <title>小米12月10日发布会还有多款生态新品：智能音箱2 Pro、米家洗衣机Pro热泵洗烘12Kg等</title>
-      <link>https://news.qq.com/rain/a/20261209A0ERE000</link>
-      <guid isPermaLink="true">https://news.qq.com/rain/a/20261209A0ERE000</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
-      <description>腾讯新闻：除小米18标准版外，12月10日小米发布会还将带来小米手表6、小米AI眼镜Pro、小米智能音箱2 Pro（球形彩电外观、MiMo大模型+超级小爱专家模式）、米家洗衣机Pro热泵洗烘12Kg（36℃低温柔烘）、米家扫旋电动牙刷Max、米家全效空气净化器2 Pro等多款生态与家电新品。</description>
-    </item>
-    <item>
-      <title>小米手表6开启预售：航天级钛金属+蓝宝石玻璃、ECG心电分析，12月10日同台发布</title>
-      <link>https://finance.sina.com.cn/wm/2026-12-08/doc-inkcmkmn6083662.shtml</link>
-      <guid isPermaLink="true">https://finance.sina.com.cn/wm/2026-12-08/doc-inkcmkmn6083662.shtml</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
-      <description>新浪财经：小米官宣12月10日19:00举行小米18旗舰新品发布会，小米手表6等生态新品同台亮相。手表6采用46mm航天级钛金属表体与人工蓝宝石玻璃，1.54英寸AMOLED圆屏、边框1.46mm、峰值3000尼特；支持连续手势操控腕上控制中心，新增专业网球模式、150+运动模式，健康监测支持ECG心电分析、睡眠HRV与血氧监测。售价与续航待发布会公布。</description>
-    </item>
-    <item>
-      <title>小米澎程11月交付30544台：N90、N70包揽增程车与大型SUV细分销冠</title>
-      <link>https://tech.ifeng.com/c/8yh4I6tIrdg</link>
-      <guid isPermaLink="true">https://tech.ifeng.com/c/8yh4I6tIrdg</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
-      <description>凤凰网科技/中国汽车报网：小米汽车11月交付数据显示，澎程系列单月交付30544台，其中N90交付20038台、N70交付10506台。N90获11月增程车销量第一、蝉联大型SUV销量第一，N70居中大型增程SUV销量第一；截至11月26日澎程累计交付超6万台。小米汽车11月全系交付超5万辆、连续两个月站上5万台阶，乘联分会口径零售与批发均为51254辆；12月推出限时购车权益（5年低息、首付4.99万元起）。</description>
+      <description>证券时报·数据宝：据证券时报数据宝统计，小米集团-W(01810.HK)12月10日回购200万股，回购最高价24.36港元、最低价24.26港元，耗资4860.58万港元，回购股份拟注销；年内累计回购金额达135.22亿港元，为当日港股回购金额第二高的公司。</description>
     </item>
   </channel>
 </rss>
