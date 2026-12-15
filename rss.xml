@@ -6,49 +6,49 @@
     <atom:link href="https://pyonline.github.io/xiaomi-news/rss.xml" rel="self" type="application/rss+xml"/>
     <description>每日自动聚合的小米（Xiaomi）最新新闻</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0800</lastBuildDate>
     <generator>xiaomi-news skill</generator>
     <item>
-      <title>小米发布 Xiaomi-Robotics-U1：具身领域首个通用多视角生成与编辑模型，五任务成功率升至82.2%</title>
-      <link>https://www.aastocks.com/share/news/hk/NOW.1557822/?l=chn&amp;ns=HK6&amp;s=81810</link>
-      <guid isPermaLink="true">https://www.aastocks.com/share/news/hk/NOW.1557822/?l=chn&amp;ns=HK6&amp;s=81810</guid>
+      <title>小米公益基金会紧急驰援甘肃会宁5.8级地震，捐赠赈济家庭箱与保暖棉衣</title>
+      <link>https://www.ithome.com/1/041/562.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/041/562.htm</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
-      <description>阿斯达克财经网：小米发布 Xiaomi-Robotics-U1，面向具身智能，将基于机器人状态的多视角场景生成与基于指令的通用多视角编辑统一在同一模型，支持迁移、替换、添加、移除、移动五类操作。在每项仅 1-8 小时真实示范的小样本设置下，未见环境五个任务平均成功率从 11.1% 提升至 82.2%。</description>
+      <description>IT之家：12月14日5时13分甘肃白银会宁县发生5.8级地震。小米公益基金会响应应急管理部政社协同物资保障机制，联动中国红十字基金会捐赠300个赈济家庭箱、联动北京新阳光慈善基金会捐赠500件保暖棉衣，物资当日启运；并联动甘肃省慈善联合总会规划灾后重建。雷军转发祈愿“同心抗灾，会宁安康”。凤凰网科技、封面新闻、腾讯新闻多源佐证。</description>
     </item>
     <item>
-      <title>雷军官宣小米汽车冬季大挑战：四款车一路向北，实测 -5℃ 至 -35℃ 续航</title>
-      <link>https://news.qq.com/rain/a/20261214A08Z3Y00</link>
-      <guid isPermaLink="true">https://news.qq.com/rain/a/20261214A08Z3Y00</guid>
+      <title>小米手环10 Pro新版本内测启动：澎湃OS 4视觉升级，支付宝新增极速支付</title>
+      <link>https://m.ithome.com/html/1041748.htm</link>
+      <guid isPermaLink="true">https://m.ithome.com/html/1041748.htm</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
-      <description>快科技：12 月 14 日，小米汽车宣布 12 月 15 日启动“小米汽车冬季大挑战”，小米 SU7、YU7、澎程 N70 Max、N90 Max 四款车从山海关出发一路向北，累计行驶 7400 公里以上，覆盖 -5℃ 至 -35℃，设三大挑战项目考察低温续航、能耗与长途出行能力。</description>
+      <description>IT之家：小米官方12月14日宣布小米手环10 Pro新版本内测启动，“先锋体验计划”特邀招募300名米粉。升级内容包括澎湃OS 4视觉升级、支付宝极速支付（碰一下免二次确认）、运动结束提醒优化、健康研究空间提示及4只萌宠表盘。报名12/14 18:00-20:00，内测12/15至12/22。</description>
     </item>
     <item>
-      <title>小米 SU7/YU7 全量推送 OTA 1.20：新增 iPhone 数字钥匙，城市领航门槛降至 100km</title>
-      <link>https://news.qq.com/rain/a/20261214A072AN00</link>
-      <guid isPermaLink="true">https://news.qq.com/rain/a/20261214A072AN00</guid>
+      <title>曝REDMI K100 Ultra 2nm旗舰外围规格：双扬声器、独立AI键、2K超高刷四等边屏</title>
+      <link>https://news.qq.com/rain/a/20261214A07T7M00</link>
+      <guid isPermaLink="true">https://news.qq.com/rain/a/20261214A07T7M00</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
-      <description>IT之家：小米向 SU7/Ultra、YU7 及澎程推送 OTA 1.20（Xiaomi HyperOS 1.20），涵盖辅助驾驶与智能座舱：“端到端辅助驾驶”更名“全域领航辅助”，车位级领航范围扩大，新增 iPhone 数字钥匙、无麦 K 歌、哨兵模式视觉识别等，城市领航辅助里程门槛由 300km 降至 100km。</description>
+      <description>PChome/腾讯新闻：数码博主@数码闲聊站12月14日爆料，小米新性能旗舰（网友推测为REDMI K100 Ultra）采用2nm芯片，配双1115系对称式双扬声器、大尺寸马达、疑似独立AI键、3D超声波指纹、IP68/IP69防尘防水及USB 3.2；2K 185Hz四等边屏、10000mAh电池、100W有线+50W无线充、主动散热风扇，预计明年上半年推出。属博主爆料，以官方为准。</description>
     </item>
     <item>
-      <title>政策暖风叠加 OpenAI 在华设企，小米集团港股 12 月 14 日涨超 3%</title>
-      <link>https://www.163.com/dy/article/LE45JCTP05198CJN.html</link>
-      <guid isPermaLink="true">https://www.163.com/dy/article/LE45JCTP05198CJN.html</guid>
+      <title>曝小米阔直板与阔折叠均规划独占自研芯片，多项目已进入开案评估</title>
+      <link>https://so.html5.qq.com/page/real/search_news?docid=70000021_5416b1f55fa30452</link>
+      <guid isPermaLink="true">https://so.html5.qq.com/page/real/search_news?docid=70000021_5416b1f55fa30452</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
-      <description>财联社：12 月 14 日，中央经济工作会议提出深入推进“人工智能+”行动，叠加 OpenAI 在华设立供应链公司消息，港股科技硬件板块活跃，小米集团-W（01810.HK）涨 3.32%，比亚迪电子、富智康、舜宇光学等同步上涨。</description>
+      <description>腾讯网：数码博主@智慧皮卡丘12月14日爆料，小米阔折叠与阔直板两大新形态产品线均规划搭载独占自研芯片，相关项目已进入开案评估阶段，将针对不同形态定制专属芯片方案，走高端差异化定位。官方尚未回应，最终命名、时间与规格待官方揭晓。</description>
     </item>
     <item>
-      <title>小米18 512GB 版全渠道补货，第三方称销量“较前代翻倍但没网上吹那么高”</title>
-      <link>https://www.ithome.com/1/041/164.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/041/164.htm</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0800</pubDate>
-      <description>IT之家：12 月 13 日，数码博主@数码闲聊站称小米 18 的 512GB 版本全渠道几乎都在补货。对销量其回应“只摸到粗略数据，没有网上吹那么高，但确实相较于前代翻倍了”，并称部分版本又陷入类似 17 Pro 系列的缺货境况。</description>
+      <title>疑似新一代小米YU7路测曝光：空间升级、车身姿态更低趴</title>
+      <link>https://news.qq.com/rain/a/20261214A0BPIY00</link>
+      <guid isPermaLink="true">https://news.qq.com/rain/a/20261214A0BPIY00</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+      <description>CNMO科技/腾讯新闻：博主@小鱼干聊车12月14日发布疑似新一代小米YU7伪装路测车照片，车身覆盖黑白漩涡迷彩，车顶线条自B柱后下滑接近溜背造型、尾门开口更低、轮眉间隙更小更贴地；博主称后备箱空间为重点升级项。仍处路测阶段，具体参数待官方公布，属爆料。</description>
     </item>
     <item>
-      <title>开发者为小米 YU7 后排控制屏解锁 BL 锁并获 Root 权限</title>
-      <link>https://news.qq.com/rain/a/20261213A07XOR00</link>
-      <guid isPermaLink="true">https://news.qq.com/rain/a/20261213A07XOR00</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0800</pubDate>
-      <description>IT之家：12 月 13 日，有开发者在 B 站发布视频称成功为小米 YU7 后排控制屏解锁 BL 锁并获得 Root 权限，并用 DevCheck Pro 展示硬件规格：1584×712 分辨率 60Hz 屏幕、联发科 Helio G81-Ultra 处理器、4GB RAM + 64GB 存储。出于安全考虑未公布解锁文件。</description>
+      <title>小米18 Fold中折叠累计销量约13.05万台，12月起四版本涨价1000元</title>
+      <link>https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczzwm1719726.shtml</link>
+      <guid isPermaLink="true">https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczzwm1719726.shtml</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+      <description>快科技/新浪科技：博主RD观测12月14日公布数据，截至2026年第48周（11月23日至29日），小米18 Fold累计终端零售销量约13.05万台。该机9月7日发布、首发10999元起，12月1日四个版本统一涨价1000元，起售价升至11999元；首发玄戒O3，16GB+1TB版首发商用长鑫LPDDR6内存。</description>
     </item>
   </channel>
 </rss>
