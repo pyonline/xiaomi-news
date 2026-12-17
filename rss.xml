@@ -6,49 +6,42 @@
     <atom:link href="https://pyonline.github.io/xiaomi-news/rss.xml" rel="self" type="application/rss+xml"/>
     <description>每日自动聚合的小米（Xiaomi）最新新闻</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0800</lastBuildDate>
     <generator>xiaomi-news skill</generator>
     <item>
-      <title>雷军12月16日生日 米粉网友在线送祝福</title>
-      <link>https://feng.ifeng.com/c/8yt2xRsb7ED</link>
-      <guid isPermaLink="true">https://feng.ifeng.com/c/8yt2xRsb7ED</guid>
+      <title>小米手机射频团队论文入选IEDM 2026 在5G-A及6G取得重要突破</title>
+      <link>https://www.ithome.com/1/042/975.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/042/975.htm</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
-      <description>快科技：12月16日是小米 CEO 雷军生日，小米新媒体总监发微博送上祝福，众多米粉和网友纷纷留言。雷军1969年出生于湖北仙桃，2010年与13位联合创始人创办小米，2011年发布第一代小米手机。</description>
+      <description>IT之家/腾讯新闻/凤凰网科技：小米技术官方12月16日宣布，小米手机射频团队与苏州能讯高能半导体、香港科技大学合作的论文入选全球半导体顶会IEDM 2026。该论文率先报道面向未来6G移动终端的高效率宽带低压氮化镓射频功率放大器，覆盖U6G频段、功率附加效率达57%，系继2025年首次亮相后再获国际顶尖学术平台认可。</description>
     </item>
     <item>
-      <title>小米汽车冬季大挑战第一关成绩揭晓：四款车低温高速续航达成率均超60%</title>
-      <link>https://news.qq.com/rain/a/20261215A09XA400</link>
-      <guid isPermaLink="true">https://news.qq.com/rain/a/20261215A09XA400</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
-      <description>快科技：雷军公布“小米汽车全家桶冬季大挑战”首关成绩，山海关至哈尔滨 -5℃至5℃ 低温高速实测。SU7 Pro 行驶1134.7km、电耗16.2kWh/100km，YU7 长续航版1009.4km、电耗18.6kWh，澎程N70 Max 975.7km、N90 Max 1159.2km，全系达成率超60%，三款里程破千。</description>
+      <title>REDMI Note 18系列官宣定档12月22日 首次推出Pro Max版本</title>
+      <link>https://www.163.com/dy/article/LE8REVAD0511B8LM.html</link>
+      <guid isPermaLink="true">https://www.163.com/dy/article/LE8REVAD0511B8LM.html</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
+      <description>IT之家/新浪财经/网易：12月16日，REDMI红米手机官微宣布Note 18系列定档12月22日19:00发布，以“超国标品质”打造新一代国民手机，主打更抗摔、更防水、更长续航、更流畅体验。该系列首次新增Pro Max版本，形成标准版/Pro/Pro Max三杯阵容；卢伟冰同时公布Note系列十二年累计销量达517,518,528台（超5亿台）。</description>
     </item>
     <item>
-      <title>小米开启 HyperOS 4.1 内测：覆盖三大品牌超40款设备，基于 Android 17</title>
-      <link>https://m.cnmo.com/news/824654.html</link>
-      <guid isPermaLink="true">https://m.cnmo.com/news/824654.html</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
-      <description>手机中国（CNMO）：12月15日小米启动 HyperOS 4.1 内部开发，首批测试固件已现身内部服务器，覆盖小米、REDMI、POCO 三大品牌超40款手机与平板，均基于 Android 17 构建，内部版本号以 OS4.0.100.1 开头；外界推测正式推送或于2027年1月下旬开始。</description>
+      <title>小米澎湃OS 4 Beta第二期招募开启 12月17日起分批推送</title>
+      <link>https://news.qq.com/rain/a/20261216A06NRI00</link>
+      <guid isPermaLink="true">https://news.qq.com/rain/a/20261216A06NRI00</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
+      <description>IT之家/腾讯新闻：12月16日，小米澎湃OS 4 Beta第二期招募计划公告，用户可在小米社区内测中心报名。覆盖手机端小米18 Fold/18 Pro Max/18 Pro/18及REDMI K100 Pro Max/K100 Pro/K100，平板端Xiaomi Pad 9 Pro Max/Pad 9 Pro/Pad 9。第一批用户12月17日起陆续收到推送，属早期工程测试版，不建议主力机升级。</description>
     </item>
     <item>
-      <title>标普下调小米评级展望至“稳定” 确认“BBB”长期信用评级</title>
-      <link>https://m.10jqka.com.cn/20261215/c682908552.shtml</link>
-      <guid isPermaLink="true">https://m.10jqka.com.cn/20261215/c682908552.shtml</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
-      <description>同花顺财经：12月15日标普全球评级将小米长期评级展望从“正面”调整为“稳定”，确认“BBB”长期发行人信用评级。标普预计小米新能源汽车、AI 等创新业务2026年 EBITDA 亏损超90亿元，内存成本高企压力或持续至2027年，但智能手机与互联网服务表现相对稳健。</description>
+      <title>小米汽车入驻哈尔滨冰雪大世界 澎程叠叠乐冰雕与N70补给暖舱亮相</title>
+      <link>https://m.thepaper.cn/newsDetail_forward_34711966</link>
+      <guid isPermaLink="true">https://m.thepaper.cn/newsDetail_forward_34711966</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
+      <description>澎湃新闻/大象网：12月16日第二十八届哈尔滨冰雪大世界开园，小米汽车同日宣布正式入驻，系小米品牌首次亮相这一世界级冰雪文旅IP。主题冰建由澎程“叠叠乐”冰雕与澎程N70补给暖舱组成，制作周期近20天、调集约90位冰雕师傅、累计用冰2800余立方米，冰雕高近10米、顶部停放一辆澎程N90 Max，总高约12米。</description>
     </item>
     <item>
-      <title>小米 SU7 加长版（SU9）现身北京通州 曝支持后轮转向</title>
-      <link>https://news.qq.com/rain/a/20261215A0FVBC00</link>
-      <guid isPermaLink="true">https://news.qq.com/rain/a/20261215A0FVBC00</guid>
+      <title>花旗发行挂钩小米集团H股欧式现金结算认沽权证 12月17日上市</title>
+      <link>https://finance.sina.com.cn/stock/aigc/hkgg/2026-12-15/doc-inkefhim2107963.shtml</link>
+      <guid isPermaLink="true">https://finance.sina.com.cn/stock/aigc/hkgg/2026-12-15/doc-inkefhim2107963.shtml</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
-      <description>IT之家：博主 @尊川川 透露小米 SU7 加长版（俗称 SU9）现身北京市通州区，并称该车支持后轮转向。此前商标公告显示 SU9 LUX 已进入初审，有望瞄准行政豪华旗舰市场。（博主爆料，非官方证实）</description>
-    </item>
-    <item>
-      <title>REDMI Pad3 发布：双桌面教育系统+清华北大课程，10000mAh 电池12月18日发售</title>
-      <link>https://pad.zol.com.cn/1284/12845311.html</link>
-      <guid isPermaLink="true">https://pad.zol.com.cn/1284/12845311.html</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
-      <description>中关村在线：12月15日 REDMI 发布 Pad3，搭载小米教育中心5.0，首次实现学玩双模式桌面，整合超200门由清华北大毕业生主讲的课程，内置10000mAh 电池、2.5K 护眼屏；已开启预约，12月18日10时正式发售。</description>
+      <description>新浪财经：花旗环球金融欧洲AG公告，将发行两只欧式现金结算单一股份权证，其中代号20378为认沽权证，挂钩小米集团B类股份，发行额8000万份，行使价23.820港元，每20份权证对应1股股份。两只权证推出日为12月14日，预计12月17日于港交所上市，到期日2027年6月16日。</description>
     </item>
   </channel>
 </rss>
