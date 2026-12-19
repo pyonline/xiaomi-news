@@ -6,35 +6,42 @@
     <atom:link href="https://pyonline.github.io/xiaomi-news/rss.xml" rel="self" type="application/rss+xml"/>
     <description>每日自动聚合的小米（Xiaomi）最新新闻</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0800</lastBuildDate>
     <generator>xiaomi-news skill</generator>
     <item>
-      <title>小米汽车冬季大挑战第二关成绩揭晓：SU7 Pro、YU7哈尔滨低温城区续航均破500km</title>
-      <link>https://news.mydrivers.com/1/1174/1174133.htm</link>
-      <guid isPermaLink="true">https://news.mydrivers.com/1/1174/1174133.htm</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0800</pubDate>
-      <description>快科技：12月17日，雷军公布小米汽车冬季大挑战第二弹成绩。测试12月6日在哈尔滨三环进行，气温-15℃至-8℃，四车换雪地胎、全程无中途补能：小米SU7 Pro行驶565.6km（百公里电耗16.5kWh），YU7长续航版533km（17.2kWh），两台纯电车均破500km；增程澎程N70 Max纯电行驶337.7km、N90 Max纯电299.5km，结束时电量均为2%。</description>
+      <title>雷军晒小米汽车冬季大挑战第三弹极寒穿越成绩：SU7、YU7跑约350km一管电直达</title>
+      <link>https://news.qq.com/rain/a/20261218A0CE2I00</link>
+      <guid isPermaLink="true">https://news.qq.com/rain/a/20261218A0CE2I00</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+      <description>快科技/腾讯新闻：12月18日，雷军公布小米汽车冬季大挑战第三弹极寒穿越成绩。测试12月10日从漠河驶向根河，气温低至-35℃至-22℃，四车换装雪地胎。小米SU7 Pro行驶349.8公里、百公里电耗25.5kWh，YU7长续航版行驶352.8公里、电耗25.8kWh；增程车型澎程N70 Max、N90 Max分别行驶350.8公里、350.6公里，综合续航达成率46.3%、46.5%。</description>
     </item>
     <item>
-      <title>REDMI Note 18 Pro系列通过三大权威机构认证 抗摔超国标</title>
-      <link>https://news.qq.com/rain/a/20261217A06BUL00</link>
-      <guid isPermaLink="true">https://news.qq.com/rain/a/20261217A06BUL00</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0800</pubDate>
-      <description>腾讯新闻：12月17日，REDMI宣布Note 18 Pro系列获中国质量认证中心、中国泰尔实验室、中国赛宝实验室三大机构认证，通过3米高度40次花岗岩正面反复跌落测试，配备同档罕见的康宁大猩猩玻璃Victus 2，抗摔能力全面超越国标。该系列12月22日19:00发布，首次形成标准版、Pro、Pro Max三杯齐发。</description>
+      <title>和记电讯成为Xiaomi MiMo首个香港电讯营办商 引入MiMo-V2.6系列模型</title>
+      <link>https://news.qq.com/rain/a/20261218A0GOR900</link>
+      <guid isPermaLink="true">https://news.qq.com/rain/a/20261218A0GOR900</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+      <description>腾讯新闻/香港商报：12月18日，和记电讯香港(00215.HK)宣布与小米集团-W(01810.HK)开展AI合作，成为全港首个与Xiaomi MiMo合作的电讯营办商。双方将提供Xiaomi MiMo-V2.6系列三款模型，协助3Business企业客户将AI应用于智能客服、文件处理及工作流程自动化。该系列支援原生全模态与百万词元上下文视窗。</description>
     </item>
     <item>
-      <title>卢伟冰揭晓REDMI Note 18 Pro防水规格：IP66至IP69K大满贯、2米水深5天</title>
-      <link>https://news.qq.com/rain/a/20261217A0894H00</link>
-      <guid isPermaLink="true">https://news.qq.com/rain/a/20261217A0894H00</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0800</pubDate>
-      <description>腾讯新闻/PChome：12月17日，小米集团总裁卢伟冰公布REDMI Note 18 Pro系列防水能力：通过三大权威机构认证，完成2米水深连续5天防水测试，同时支持IP66、IP68、IP69、IP69K四重防护，覆盖喷水、浸水与高温高压喷水场景。新机12月22日19:00发布，已在电商开启预约。</description>
+      <title>REDMI Note 18 Pro Max官宣搭载10080mAh最大小米金沙江电池 支持67W快充</title>
+      <link>https://www.ithome.com/1/044/172.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/044/172.htm</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+      <description>IT之家：12月18日，REDMI官方宣布Note 18 Pro Max电池升档，搭载10080mAh迄今最大小米金沙江电池，支持67W有线充电、22.5W有线反充，采用旗舰级高硅含量、支持1600次长循环“五年耐用”。12月22日至2027年1月3日首销期购机免费送小金刚无忧服务包，至高享五年免费换电池2次。Note 18系列将于12月22日正式发布。</description>
     </item>
     <item>
-      <title>REDMI Note 18 Pro Max「晶钻红」配色亮相 微米级光刻工艺</title>
-      <link>https://www.ithome.com/1/043/504.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/043/504.htm</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0800</pubDate>
-      <description>IT之家：12月17日，REDMI官方公布Note 18 Pro Max全新配色「晶钻红」外观，采用微米级光刻工艺+细密星钻纹理设计，搭配金色直边中框与金色镜头区域点缀。Note 18系列已定档12月22日发布，首次提供Pro Max机型。此前还公布过光致变色工艺的「晴空暖霞」配色。</description>
+      <title>小米米家智能净烟机3开启预售2499元 新增燃气监测功能</title>
+      <link>https://www.ithome.com/1/044/223.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/044/223.htm</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+      <description>IT之家：12月18日，小米宣布米家智能净烟机3开启预售，预售价2499元，12月30日晚8点新品首发。新品搭载三重净烟专利、新一代直流变频电机风速14m/s（较上代提升17%），内置PM2.5传感器，并新增燃气监测功能，天然气泄漏时主动提醒并联动米家App远程通知。</description>
+    </item>
+    <item>
+      <title>REDMI Note 18系列超国标品质震撼央视主持王冰冰：防水抗摔测试全通过，雷军转发称“国民手机”</title>
+      <link>https://news.qq.com/rain/a/20261218A07Y5L00</link>
+      <guid isPermaLink="true">https://news.qq.com/rain/a/20261218A07Y5L00</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+      <description>快科技/腾讯新闻：12月18日，央视主持人王冰冰走进泰尔实验室，见证REDMI Note 18系列接受2米水深浸泡5天、3米高度跌落40次、暴雨级喷淋等超国标测试，新机均正常运行；雷军转发称“Note系列，国民手机”。Note 18 Pro系列实现IP66/IP68/IP69/IP69K防水大满贯，配康宁大猩猩玻璃Victus 2，将于12月22日发布。</description>
     </item>
   </channel>
 </rss>
