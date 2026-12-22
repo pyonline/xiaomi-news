@@ -6,49 +6,56 @@
     <atom:link href="https://pyonline.github.io/xiaomi-news/rss.xml" rel="self" type="application/rss+xml"/>
     <description>每日自动聚合的小米（Xiaomi）最新新闻</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0800</lastBuildDate>
     <generator>xiaomi-news skill</generator>
     <item>
-      <title>REDMI Note 18系列明日发布 已上架小米之家 卢伟冰称续航无敌</title>
-      <link>https://www.163.com/dy/article/LELI29UB0511CPVM.html</link>
-      <guid isPermaLink="true">https://www.163.com/dy/article/LELI29UB0511CPVM.html</guid>
+      <title>小米18 Max大屏新机曝光：2nm骁龙平台、华星屏并支持eSIM</title>
+      <link>https://news.qq.com/rain/a/20261222A04VF400</link>
+      <guid isPermaLink="true">https://news.qq.com/rain/a/20261222A04VF400</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+      <description>腾讯新闻/快科技：科技媒体从代码库发现小米未发布新机，内部代号valencia、型号Q22U，海外或命名18T Pro Max，国行预计为小米18 Max。新机预计搭载2nm第六代骁龙8至尊版与TCL华星屏幕，海外版支持eSIM，计划明年上半年登场；目前为爆料信息，以官方为准。</description>
+    </item>
+    <item>
+      <title>REDMI Note 18 Pro系列官宣首搭跌倒风险预警：手机放裤兜即可检测步态</title>
+      <link>https://news.qq.com/rain/a/20261221A0ATMO00</link>
+      <guid isPermaLink="true">https://news.qq.com/rain/a/20261221A0ATMO00</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
-      <description>快科技/网易：REDMI Note 18系列将于12月22日正式发布，新机已在小米之家上架可提前到店体验，卢伟冰称其&#x27;续航无敌&#x27;。博主科技时辰实测Note 18 Pro Max在5G卡、亮度音量50%条件下连续5小时高强度使用剩余74%电量；该机内置10080mAh金沙江电池，刷新小米手机电池容量纪录，支持67W快充及22.5W反向充电。</description>
+      <description>凤凰网科技/腾讯新闻：卢伟冰宣布REDMI Note 18 Pro系列首发跌倒风险预警，内置三大步态健康AI模型，可感知五大步态并检测步行速度，手机放在裤兜即可完成检测。该系列将于12月22日19:00发布，首次加入Pro Max机型。</description>
     </item>
     <item>
-      <title>小米登顶2026年11月中国移动电源线上市场销量销额双第一</title>
-      <link>https://www.163.com/dy/article/LELFMTCA0531D3YN.html</link>
-      <guid isPermaLink="true">https://www.163.com/dy/article/LELFMTCA0531D3YN.html</guid>
+      <title>REDMI Note 18全系预装澎湃OS 4：主打启动更快、卡顿更少</title>
+      <link>https://news.qq.com/rain/a/20261221A06V4C00</link>
+      <guid isPermaLink="true">https://news.qq.com/rain/a/20261221A06V4C00</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
-      <description>洛图科技RUNTO/网易：据洛图科技（RUNTO）数据，2026年11月中国移动电源线上主流市场零售量278.7万台、零售额4.0亿元；小米以12.5%销量份额、12.2%销额份额登顶量额双榜第一，成交均价140.5元。</description>
+      <description>PChome/腾讯新闻：REDMI宣布Note 18全系出厂搭载澎湃OS 4，通过负载精算、内存预载和运行环境优化提升响应。官方对比数据显示，30个应用连续启动总耗时较澎湃OS 3减少约17.5%。新机12月22日19:00发布。</description>
     </item>
     <item>
-      <title>小米SU7 Ultra Extreme现身北京亦庄 纽北赛道成绩明年公布</title>
-      <link>https://news.qq.com/rain/a/20261220A0B40H00</link>
-      <guid isPermaLink="true">https://news.qq.com/rain/a/20261220A0B40H00</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0800</pubDate>
-      <description>腾讯新闻/IT之家：12月20日，汽车博主@尊川川发文透露，小米SU7 Ultra Extreme现身北京通州亦庄经开区，测试车配备大尺寸刹车卡钳、运动轮毂及高性能套件。有网友询问该车纽北成绩是否明年才公布，博主回复&#x27;是的&#x27;。外媒Carscoops此前报道，该车有望在德国纽博格林赛道创造新的电动车圈速纪录。</description>
+      <title>传雷军亲自为小米MiMo募资：独立融资推进，MiMo V3传延期</title>
+      <link>https://news.qq.com/rain/a/20261221A09W2100</link>
+      <guid isPermaLink="true">https://news.qq.com/rain/a/20261221A09W2100</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
+      <description>IT时代网/腾讯新闻：据白鲸实验室报道，雷军已亲自接触多家基金，推动小米大模型MiMo独立融资；原定12月更新的MiMo V3旗舰模型据传延期。报道称融资规模与估值均为消息人士推算，小米及罗福莉尚未公开回应。</description>
     </item>
     <item>
-      <title>新款小米SU7 Ultra动力信息曝光：续航630km 综合功率1138kW</title>
-      <link>https://www.ithome.com/1/044/854.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/044/854.htm</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0800</pubDate>
-      <description>IT之家：工信部信息显示，新款小米SU7 Ultra搭载93.7kWh电池（宁德时代供应），提供多版本续航、最高630km；采用三电机四驱布局，综合功率1138kW，最高车速318km/h。</description>
+      <title>小米汽车冬季大挑战收官：三场景四款车累计测试超7400公里</title>
+      <link>https://www.d1ev.com/newsflash/319841</link>
+      <guid isPermaLink="true">https://www.d1ev.com/newsflash/319841</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
+      <description>第一电动网：小米汽车宣布冬季大挑战三大低温场景正式收官，覆盖山海关至哈尔滨高速长途、哈尔滨城区纯电续航和漠河至根河极寒穿越，SU7、YU7、澎程N70与N90参与，累计超7400公里，并发布极寒穿越一镜到底视频。</description>
     </item>
     <item>
-      <title>消息称小米明年新机有望搭载3D人脸识别 数字系列无缘首款</title>
-      <link>https://www.163.com/dy/article/LELI517R0511B8LM.html</link>
-      <guid isPermaLink="true">https://www.163.com/dy/article/LELI517R0511B8LM.html</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0800</pubDate>
-      <description>IT之家/腾讯网：12月20日，爆料博主&#x27;熊猫很秃然&#x27;称，小米将是下一个搭载3D人脸识别的厂商，首款机型不属数字系列，明年有望面世；采用屏下方案还是可见传感器等细节未披露。小米官方尚未确认，爆料内容未经证实。</description>
+      <title>小米汽车科普冬季续航：双模热泵最高18kW，解释CLTC与实测差异</title>
+      <link>https://chejiahao.autohome.com.cn/info/27157803</link>
+      <guid isPermaLink="true">https://chejiahao.autohome.com.cn/info/27157803</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
+      <description>汽车之家：小米汽车解释冬季续航下降主要来自座舱取暖、除雾、电池加热及低温内阻增加。SU7与YU7采用双模热泵，可协调电驱、压缩机与加热器三个热源，最高电池加热功率18kW；增程车型则利用增程器余热优先供暖。</description>
     </item>
     <item>
-      <title>小米汽车官宣HyperOS 1.20智能座舱升级：新增支付宝车载助手、腾讯云游戏</title>
-      <link>https://www.ithome.com/1/044/703.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/044/703.htm</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0800</pubDate>
-      <description>IT之家/腾讯新闻：12月20日，小米汽车官方补充HyperOS 1.20智能座舱升级细节：新增支付宝车载助手（语音唤醒小爱同学即可调出停车缴费页面）、汽水音乐登陆小米天际屏支持歌词显示，车载应用商店上线腾讯云游戏。支付宝车载助手适配SU7全系、SU7 Ultra、新一代SU7及YU7全系，汽水音乐适配YU7全系。</description>
+      <title>小米港股12月21日收涨1.98%，深港通净买入3321.83万元</title>
+      <link>https://jingkai@stcn.com/dc/more-rank.html?p=xcxhsgzjnxhyg2&amp;type=south-sdcjb-s</link>
+      <guid isPermaLink="true">https://jingkai@stcn.com/dc/more-rank.html?p=xcxhsgzjnxhyg2&amp;type=south-sdcjb-s</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
+      <description>证券时报/港交所：小米集团-W(01810.HK)12月21日收报24.70港元，涨1.98%；港交所行情与证券时报港股通榜单显示，当日深市港股通净买入约3321.83万元。</description>
     </item>
   </channel>
 </rss>
