@@ -6,56 +6,63 @@
     <atom:link href="https://pyonline.github.io/xiaomi-news/rss.xml" rel="self" type="application/rss+xml"/>
     <description>每日自动聚合的小米（Xiaomi）最新新闻</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0800</lastBuildDate>
     <generator>xiaomi-news skill</generator>
     <item>
-      <title>小米18 Max大屏新机曝光：2nm骁龙平台、华星屏并支持eSIM</title>
-      <link>https://news.qq.com/rain/a/20261222A04VF400</link>
-      <guid isPermaLink="true">https://news.qq.com/rain/a/20261222A04VF400</guid>
+      <title>小米豪送10000斤核桃：REDMI Note 18系列“小金刚坚不可摧挑战”开启</title>
+      <link>https://news.qq.com/rain/a/20261223A04NP500</link>
+      <guid isPermaLink="true">https://news.qq.com/rain/a/20261223A04NP500</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
+      <description>快科技：12月23日至30日全国4000家小米之家备足10000斤核桃与12万份坚果，消费者可现场用Note 18系列砸核桃体验抗摔性能。</description>
+    </item>
+    <item>
+      <title>小米18T Pro Max曝光：第六代骁龙8至尊版+2亿像素主摄，国内或以小米18 Max发布</title>
+      <link>https://news.qq.com/rain/a/20261223A054AZ00</link>
+      <guid isPermaLink="true">https://news.qq.com/rain/a/20261223A054AZ00</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
+      <description>IT之家/XiaomiTime：MiCode代码显示18T Pro Max（国内型号M645EA）搭载骁龙8至尊版第六代（SM8950），后置三摄、有望采用TCL面板，支持eSIM。</description>
+    </item>
+    <item>
+      <title>米家强光手电筒12月23日开启众筹：139元，最高2300流明、照射410米</title>
+      <link>https://baijiahao.baidu.com/s?id=1884723030718296637&amp;wfr=spider&amp;for=pc</link>
+      <guid isPermaLink="true">https://baijiahao.baidu.com/s?id=1884723030718296637&amp;wfr=spider&amp;for=pc</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
+      <description>IT之家：采用Cree XFLMNA系列灯珠与透镜光学系统，支持无级调焦、5000mAh电池、IP66防尘防水及爆闪/SOS求救模式。</description>
+    </item>
+    <item>
+      <title>REDMI Note 18系列正式发布：三款机型1499元起，Pro版配9350mAh电池</title>
+      <link>https://tech.hexun.com/2026-12-22/225459045.html</link>
+      <guid isPermaLink="true">https://tech.hexun.com/2026-12-22/225459045.html</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
-      <description>腾讯新闻/快科技：科技媒体从代码库发现小米未发布新机，内部代号valencia、型号Q22U，海外或命名18T Pro Max，国行预计为小米18 Max。新机预计搭载2nm第六代骁龙8至尊版与TCL华星屏幕，海外版支持eSIM，计划明年上半年登场；目前为爆料信息，以官方为准。</description>
+      <description>和讯网/凤凰网科技：小米12月22日晚举行2026年最后一场新品发布会，推出Note 18、Note 18 Pro与Note 18 Pro Max三款机型，售价1499元起，Pro版内置9350mAh电池。</description>
     </item>
     <item>
-      <title>REDMI Note 18 Pro系列官宣首搭跌倒风险预警：手机放裤兜即可检测步态</title>
-      <link>https://news.qq.com/rain/a/20261221A0ATMO00</link>
-      <guid isPermaLink="true">https://news.qq.com/rain/a/20261221A0ATMO00</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
-      <description>凤凰网科技/腾讯新闻：卢伟冰宣布REDMI Note 18 Pro系列首发跌倒风险预警，内置三大步态健康AI模型，可感知五大步态并检测步行速度，手机放在裤兜即可完成检测。该系列将于12月22日19:00发布，首次加入Pro Max机型。</description>
+      <title>小米发布REDMI Note 18系列：顶配2099元起，Note系列全球累计销量超5亿台</title>
+      <link>https://www.nfnews.com/content/834p8Xze3d.html</link>
+      <guid isPermaLink="true">https://www.nfnews.com/content/834p8Xze3d.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+      <description>南方都市报：魏思琪披露Note系列诞生12年全球累计销量超5亿台；Pro Max通过3米40次跌落与2米5天防水测试，并配备全链路AI反诈，过去一年识别1392万次疑似诈骗。</description>
     </item>
     <item>
-      <title>REDMI Note 18全系预装澎湃OS 4：主打启动更快、卡顿更少</title>
-      <link>https://news.qq.com/rain/a/20261221A06V4C00</link>
-      <guid isPermaLink="true">https://news.qq.com/rain/a/20261221A06V4C00</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
-      <description>PChome/腾讯新闻：REDMI宣布Note 18全系出厂搭载澎湃OS 4，通过负载精算、内存预载和运行环境优化提升响应。官方对比数据显示，30个应用连续启动总耗时较澎湃OS 3减少约17.5%。新机12月22日19:00发布。</description>
+      <title>REDMI Note 18 Pro Max发布：天玑7550-Ultra+10080mAh电池，国补1784.15元起</title>
+      <link>https://news.qq.com/rain/a/20261222A0E35000</link>
+      <guid isPermaLink="true">https://news.qq.com/rain/a/20261222A0E35000</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+      <description>IT之家：建议零售价2099元起，6.83英寸1.5K 120Hz屏、康宁Victus 2玻璃、IP66/IP68/IP69/IP69K满级防水，行业首发AI防银行卡盗刷。</description>
     </item>
     <item>
-      <title>传雷军亲自为小米MiMo募资：独立融资推进，MiMo V3传延期</title>
-      <link>https://news.qq.com/rain/a/20261221A09W2100</link>
-      <guid isPermaLink="true">https://news.qq.com/rain/a/20261221A09W2100</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
-      <description>IT时代网/腾讯新闻：据白鲸实验室报道，雷军已亲自接触多家基金，推动小米大模型MiMo独立融资；原定12月更新的MiMo V3旗舰模型据传延期。报道称融资规模与估值均为消息人士推算，小米及罗福莉尚未公开回应。</description>
+      <title>小米18T标准版手机入网：有望首发天玑8600，海外备案新增18T Pro Max</title>
+      <link>https://m.ithome.com/html/1045565.htm</link>
+      <guid isPermaLink="true">https://m.ithome.com/html/1045565.htm</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+      <description>IT之家：型号M299EA获无线电核准，内部代号Q22，不支持n79频段；消息称将首发联发科3nm天玑8600芯片，预计明年2月后发布。</description>
     </item>
     <item>
-      <title>小米汽车冬季大挑战收官：三场景四款车累计测试超7400公里</title>
-      <link>https://www.d1ev.com/newsflash/319841</link>
-      <guid isPermaLink="true">https://www.d1ev.com/newsflash/319841</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
-      <description>第一电动网：小米汽车宣布冬季大挑战三大低温场景正式收官，覆盖山海关至哈尔滨高速长途、哈尔滨城区纯电续航和漠河至根河极寒穿越，SU7、YU7、澎程N70与N90参与，累计超7400公里，并发布极寒穿越一镜到底视频。</description>
-    </item>
-    <item>
-      <title>小米汽车科普冬季续航：双模热泵最高18kW，解释CLTC与实测差异</title>
-      <link>https://chejiahao.autohome.com.cn/info/27157803</link>
-      <guid isPermaLink="true">https://chejiahao.autohome.com.cn/info/27157803</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
-      <description>汽车之家：小米汽车解释冬季续航下降主要来自座舱取暖、除雾、电池加热及低温内阻增加。SU7与YU7采用双模热泵，可协调电驱、压缩机与加热器三个热源，最高电池加热功率18kW；增程车型则利用增程器余热优先供暖。</description>
-    </item>
-    <item>
-      <title>小米港股12月21日收涨1.98%，深港通净买入3321.83万元</title>
-      <link>https://jingkai@stcn.com/dc/more-rank.html?p=xcxhsgzjnxhyg2&amp;type=south-sdcjb-s</link>
-      <guid isPermaLink="true">https://jingkai@stcn.com/dc/more-rank.html?p=xcxhsgzjnxhyg2&amp;type=south-sdcjb-s</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
-      <description>证券时报/港交所：小米集团-W(01810.HK)12月21日收报24.70港元，涨1.98%；港交所行情与证券时报港股通榜单显示，当日深市港股通净买入约3321.83万元。</description>
+      <title>米家吸顶灯Pro几何光开启预约：双线副光源设计，首发823至1646元</title>
+      <link>https://www.163.com/dy/article/LEOT4KGH0511B8LM.html</link>
+      <guid isPermaLink="true">https://www.163.com/dy/article/LEOT4KGH0511B8LM.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+      <description>IT之家：D60与L100两款分别面向卧室与客厅，Ra97全光谱灯珠、2700K-5700K宽色温，线面光源可独立开关调光并接入澎湃智联。</description>
     </item>
   </channel>
 </rss>
