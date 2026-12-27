@@ -6,56 +6,63 @@
     <atom:link href="https://pyonline.github.io/xiaomi-news/rss.xml" rel="self" type="application/rss+xml"/>
     <description>每日自动聚合的小米（Xiaomi）最新新闻</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0800</lastBuildDate>
     <generator>xiaomi-news skill</generator>
     <item>
-      <title>雷军发长文回顾小米汽车2026：SU7、N90、N70三款车拿下销量第一，累计路测超4200万公里</title>
-      <link>https://www.ithome.com/1/047/787.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/787.htm</guid>
+      <title>小米米家冰箱巨能装Pro 513L法式发售：双系统设计、机身薄至60cm，2999元</title>
+      <link>https://www.ithome.com/1/047/998.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/047/998.htm</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0800</pubDate>
+      <description>IT之家：双蒸发器双风机减少串味、离子全域净化除菌率99.999%、-1℃~5℃变温保湿抽屉，支持澎湃智联与米家App。</description>
+    </item>
+    <item>
+      <title>小米REDMI K90刷入iOS 26取得新进展：解决Touch ID难题</title>
+      <link>https://www.ithome.com/1/048/000.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/048/000.htm</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0800</pubDate>
+      <description>IT之家：B站UP主iiiiol分享REDMI K90刷入iOS 26系统最新进展，解决Touch ID相关问题。</description>
+    </item>
+    <item>
+      <title>官宣：新款小米SU7 Ultra预计2027年第二季度发布，综合功率1138kW</title>
+      <link>https://www.ithome.com/1/047/972.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/047/972.htm</guid>
       <pubDate>Sat, 26 Dec 2026 00:00:00 +0800</pubDate>
-      <description>IT之家：雷军总结2026年新一代SU7获20万元以上轿车销量第一、YU7 GT成纽北最速SUV，近两月单月交付连续超5万辆；小米汽车累计投入2940辆测试车，黑河冬测基地已有200多辆测试车、300多位工程师。</description>
+      <description>IT之家：小米汽车Ultra Club年度之夜在上海国际赛车场启幕，副总裁李肖爽宣布新款SU7 Ultra预计2027年Q2发布，三电机四驱1138kW、93.7kWh电池、最高续航630km。</description>
     </item>
     <item>
-      <title>2026小米汽车“Ultra年度之夜”12月26日上海国际赛车场开启，邀100名SU7 Ultra车主</title>
-      <link>https://www.sina.cn/news/detail/5373794441233657.html</link>
-      <guid isPermaLink="true">https://www.sina.cn/news/detail/5373794441233657.html</guid>
+      <title>雷军回应俞敏洪：谢谢帮小米澎程宣传，回京后请你喝酒</title>
+      <link>https://news.qq.com/rain/a/20261226A0E0K200</link>
+      <guid isPermaLink="true">https://news.qq.com/rain/a/20261226A0E0K200</guid>
       <pubDate>Sat, 26 Dec 2026 00:00:00 +0800</pubDate>
-      <description>新浪新闻：小米汽车UltraClub年度车主活动于12月26日在上海国际赛车场举行，包含赛道体验与落日巡游，邀请100名SU7 Ultra车主参与。</description>
+      <description>IT之家：俞敏洪在哈尔滨冰雪大世界打卡小米澎程冰雕并喊话雷军请吃饭，雷军微博转发回应，相关话题引发关注。</description>
     </item>
     <item>
-      <title>雷军直播完成哈尔滨至黑河593.2公里极寒高速续航测试：澎程N70 Max剩余CLTC 207公里</title>
-      <link>https://news.qq.com/rain/a/20261225A0F50U00</link>
-      <guid isPermaLink="true">https://news.qq.com/rain/a/20261225A0F50U00</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0800</pubDate>
-      <description>腾讯新闻：12月25日，雷军乘澎程N70 Max四人满载、换雪地胎，10:10从哈尔滨出发16:37抵达黑河，车外-22℃至-27℃，全程593.2km、平均时速109.6km/h，百公里电耗30.1kWh、亏电油耗9.6L，抵达时剩余CLTC续航207km。</description>
+      <title>博主称小米REDMI明年售价或冲上7K-8K档位：内存涨价与硬件堆料双重推动</title>
+      <link>https://news.mydrivers.com/1/1176/1176238.htm</link>
+      <guid isPermaLink="true">https://news.mydrivers.com/1/1176/1176238.htm</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0800</pubDate>
+      <description>快科技：@数码闲聊站爆料称REDMI明年预计冲上7000—8000元档位，尚未获官方定价确认；卢伟冰此前称同版本内存价格较2025年一季度涨近4倍。</description>
     </item>
     <item>
-      <title>雷军直播回应新品计划：10年内不造摩托车、目前没有造火箭计划</title>
-      <link>https://www.ithome.com/1/047/628.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/628.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0800</pubDate>
-      <description>IT之家：雷军在冬测直播中称任何新产品计划暂不能透露，明确10年内不会造摩托车、目前也无造火箭计划；对小米MPV未透露规划与推出时间，并称机器人已进小米汽车工厂实习。</description>
+      <title>消息称小米18标准版10天累计激活销量约15.6万台</title>
+      <link>https://www.163.com/dy/article/LF34P4QD0511B8LM.html</link>
+      <guid isPermaLink="true">https://www.163.com/dy/article/LF34P4QD0511B8LM.html</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0800</pubDate>
+      <description>IT之家：@数码闲聊站公布近期新旗舰激活量对比，某Mi18十天约15.6W±，日均约1.56万台；数据为博主爆料口径，未经厂商确认。</description>
     </item>
     <item>
-      <title>雷军带病坚持冬测直播并澄清感冒不是在车内冻的，忘关送礼功能引网友刷礼物</title>
-      <link>https://news.mydrivers.com/1/1176/1176050.htm</link>
-      <guid isPermaLink="true">https://news.mydrivers.com/1/1176/1176050.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0800</pubDate>
-      <description>快科技：雷军直播中多次擤鼻涕，澄清已感冒十多天、并非车内低温所致；直播前期忘关送礼功能，脸上特效不断切换，引发网友热议。</description>
+      <title>车主提小米澎程收到雷军亲笔签名徕卡影像大赛照片：全国仅十张</title>
+      <link>https://news.qq.com/rain/a/20261226A0GYCS00</link>
+      <guid isPermaLink="true">https://news.qq.com/rain/a/20261226A0GYCS00</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0800</pubDate>
+      <description>快科技：多位小米车主提车时获赠雷军亲笔签名的徕卡影像大赛样张，车主称全国只有十张，雷军以此送上新年祝福。</description>
     </item>
     <item>
-      <title>小米科技年货节开启：小米17 Ultra全版本闪降1000元、6999元起，赠影像套装</title>
-      <link>https://news.mydrivers.com/1/1176/1176032.htm</link>
-      <guid isPermaLink="true">https://news.mydrivers.com/1/1176/1176032.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0800</pubDate>
-      <description>快科技：12月25日至2027年1月3日，小米17 Ultra标准版与徕卡版五个版本统一下调1000元，到手6999元起，购机享十选一好礼并赠399元或999元影像套装。</description>
-    </item>
-    <item>
-      <title>REDMI Turbo 6标准版配置曝光：骁龙7 Gen4、6.59英寸1.5K屏、9000mAh级电池</title>
-      <link>https://news.mydrivers.com/1/1176/1176027.htm</link>
-      <guid isPermaLink="true">https://news.mydrivers.com/1/1176/1176027.htm</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0800</pubDate>
-      <description>快科技：博主数码闲聊站暗示，REDMI Turbo 6标准版将采用6.59英寸1.5K中屏、高通第四代骁龙7移动平台、9000mAh级电池与2亿像素大底主摄；尚未获官方确认。</description>
+      <title>雷军直播称小米汽车即将迎来第100万辆交付：两年零九个月造出三台车</title>
+      <link>https://m.10jqka.com.cn/20261226/c683304693.shtml</link>
+      <guid isPermaLink="true">https://m.10jqka.com.cn/20261226/c683304693.shtml</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0800</pubDate>
+      <description>同花顺：雷军在12月25日冬测直播中表示，小米汽车交付量即将突破100万辆，从2024年4月首款车型交付算起约两年零九个月。</description>
     </item>
   </channel>
 </rss>
