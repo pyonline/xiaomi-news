@@ -6,28 +6,42 @@
     <atom:link href="https://pyonline.github.io/xiaomi-news/rss.xml" rel="self" type="application/rss+xml"/>
     <description>每日自动聚合的小米（Xiaomi）最新新闻</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0800</lastBuildDate>
     <generator>xiaomi-news skill</generator>
     <item>
-      <title>中国摄像头线上市场最新排名出炉：小米销量蝉联第一 海康威视增速领跑TOP4</title>
-      <link>https://news.mydrivers.com/1/1176/1176300.htm</link>
-      <guid isPermaLink="true">https://news.mydrivers.com/1/1176/1176300.htm</guid>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 +0800</pubDate>
-      <description>快科技：洛图科技发布2026年11月中国监控摄像头线上市场数据，小米以13.9%销量份额蝉联第一，销额份额13.9%居第二，销量、销额份额环比分别提升0.7和0.9个百分点。</description>
+      <title>小米开源语音模型OmniVoice下载量突破1800万次！支持600余种语言克隆</title>
+      <link>https://news.mydrivers.com/1/1176/1176612.htm</link>
+      <guid isPermaLink="true">https://news.mydrivers.com/1/1176/1176612.htm</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0800</pubDate>
+      <description>快科技：截至2026年12月中旬，小米AI实验室开源语音合成模型OmniVoice在Hugging Face累计下载量突破1800万次，GitHub Star达1.89万；支持600余种语言语音合成与零样本语音克隆，推理速度最快达实时40倍。</description>
     </item>
     <item>
-      <title>最高法发布第50批指导性案例：小米「小米」主商标驰名商标跨类保护入选</title>
-      <link>https://www.court.gov.cn/zixun/xiangqing/521161.html</link>
-      <guid isPermaLink="true">https://www.court.gov.cn/zixun/xiangqing/521161.html</guid>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 +0800</pubDate>
-      <description>最高人民法院：指导性案例283号（小某科技、小某通讯诉潮州市零某智能科技等）明确，在智能马桶等商品上使用「小米零度」等标识攀附小米第9类主商标的，法院依法支持认定「小米」为驰名商标并据此判赔。</description>
+      <title>小米杀入无线麦克风市场！仅重10g 支持三挡AI降噪</title>
+      <link>https://news.mydrivers.com/1/1176/1176623.htm</link>
+      <guid isPermaLink="true">https://news.mydrivers.com/1/1176/1176623.htm</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0800</pubDate>
+      <description>快科技：小米对讲机官方微博预热手机专属音频设备，将于12月30日10点开启众筹预约。新品为无线领夹麦克风，单机约10g、最大声压级130dB、支持三挡AI降噪与两发射四接收方案；售价与正式名称尚未公布。</description>
     </item>
     <item>
-      <title>小米科技诉上海格物致品等侵害商标权纠纷案12月28日开庭</title>
-      <link>https://finance.sina.com.cn/stock/aigc/bwdt/shkt/2026-12-26/doc-inkfkwwn6806488.shtml</link>
-      <guid isPermaLink="true">https://finance.sina.com.cn/stock/aigc/bwdt/shkt/2026-12-26/doc-inkfkwwn6806488.shtml</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0800</pubDate>
-      <description>新浪财经：上海开庭公告显示，小米科技有限责任公司诉上海格物致品网络科技有限公司、义乌市义誊电子商务商行侵害商标权纠纷案于2026年12月28日08:50在上海知识产权法院开庭。</description>
+      <title>众筹价69元！小米智能插座4 Pro发布：自带彩屏 支持功率/电量统计</title>
+      <link>https://news.mydrivers.com/1/1176/1176605.htm</link>
+      <guid isPermaLink="true">https://news.mydrivers.com/1/1176/1176605.htm</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0800</pubDate>
+      <description>快科技：小米智能插座4 Pro上架小米有品，2027年1月4日10点开启众筹，众筹价69元、建议零售价79元。正面配数字彩屏显示功率与定时状态，支持2.4GHz Wi-Fi 6直连、用电统计、充电保护与取暖保护，最大功率2500W。</description>
+    </item>
+    <item>
+      <title>89元：小米推出米家电动清洁刷，配备6款磁吸可替换刷头</title>
+      <link>https://www.ithome.com/1/048/378.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/048/378.htm</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0800</pubDate>
+      <description>IT之家：米家电动清洁刷上架小米有品，定价89元，1月4日开启众筹。配6款磁吸可替换刷头，支持智能压感与强磁高速电机，瞬时扭矩0.8牛·米，IPX7防水，2000mAh电池续航180分钟。</description>
+    </item>
+    <item>
+      <title>小米集团-W 12月28日回购251.82万股耗资6020.19万港元，年内累计回购136.31亿港元</title>
+      <link>https://www.stcn.com/article/detail/4398997.html</link>
+      <guid isPermaLink="true">https://www.stcn.com/article/detail/4398997.html</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0800</pubDate>
+      <description>证券时报·数据宝：港交所公告显示，小米集团-W于12月28日以每股23.84-24.00港元回购251.82万股，耗资6020.19万港元，拟全部注销；当日收盘23.94港元跌5.30%，年内累计127次回购共136.31亿港元。</description>
     </item>
   </channel>
 </rss>
