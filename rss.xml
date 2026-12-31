@@ -6,42 +6,63 @@
     <atom:link href="https://pyonline.github.io/xiaomi-news/rss.xml" rel="self" type="application/rss+xml"/>
     <description>每日自动聚合的小米（Xiaomi）最新新闻</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0800</lastBuildDate>
     <generator>xiaomi-news skill</generator>
     <item>
-      <title>米家强光手电筒众筹金额破104.5万元，支持人数超2.25万</title>
-      <link>https://news.mydrivers.com/1/1176/1176898.htm</link>
-      <guid isPermaLink="true">https://news.mydrivers.com/1/1176/1176898.htm</guid>
+      <title>小米 SU7 与极氪 007 对撞案二审落槌：百万粉汽车博主被判刑一年八个月，并处罚金十万元</title>
+      <link>https://www.ithome.com/1/050/079.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/050/079.htm</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0800</pubDate>
+      <description>IT之家 / 观察者网：北京司法机关消息，高某损害小米汽车商品声誉案二审维持一审原判。法院查明其团队隐瞒小米 SU7 小电瓶电源线在碰撞前被人为拆装的事实，并使用被叉车损坏的小电瓶照片，宣称 eCall 紧急呼叫失效。</description>
+    </item>
+    <item>
+      <title>小米发布 Xiaomi-Robotics-2 通用机器人基座模型：开放场景 200+ 任务零样本泛化，雷军宣布近期全面开源</title>
+      <link>https://www.ithome.com/1/049/685.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/049/685.htm</guid>
       <pubDate>Wed, 30 Dec 2026 00:00:00 +0800</pubDate>
-      <description>快科技：12月23日开启众筹的米家强光手电筒众筹价139元，截至12月30日仅小米商城平台众筹金额已达104.5万元、进度超999%，预计12月31日起发货。</description>
+      <description>IT之家：小米新一代通用机器人基座模型号称国内首个“真实场景开箱即用”具身模型，一套权重在未见过的环境完成 200+ 开放任务；在小米汽车超级工厂连续 20 小时折叠 3294 个料箱，家庭场景自主完成超 25 分钟衣物送洗收纳；RoboCasa365 平均任务成功率 69.2% 位列 Non-agentic 组第一。雷军宣布近期全面开源该模型。</description>
     </item>
     <item>
-      <title>卢伟冰称2026小米徕卡跨年影展正式开幕，落地厦门鼓浪屿</title>
-      <link>https://news.qq.com/rain/a/20261229A0GGDP00</link>
-      <guid isPermaLink="true">https://news.qq.com/rain/a/20261229A0GGDP00</guid>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 +0800</pubDate>
-      <description>CNMO/腾讯新闻：小米集团总裁卢伟冰12月29日发文宣布2026小米徕卡跨年影展在厦门鼓浪屿开幕，百余万张照片展出，标志小米与徕卡合作从影像调校延伸至线下影像文化。</description>
+      <title>小米推出 1199 元米家智能除湿机 25L：一天除湿 25 升，能效高于国标 56%</title>
+      <link>https://www.ithome.com/1/049/872.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/049/872.htm</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0800</pubDate>
+      <description>IT之家：建议零售价 1599 元、众筹价 1199 元，适用 50 平方米，搭载松下双转子压缩机与 C 型热交换器，睡眠模式低至 33.2dB(A)，4.5L 水箱并支持排水管持续运行与米家 App 控制。</description>
     </item>
     <item>
-      <title>雷军发布小米YU7 GT涨价海报：2027年1月1日起售价上调至40.99万元起</title>
-      <link>https://news.mydrivers.com/1/1176/1176878.htm</link>
-      <guid isPermaLink="true">https://news.mydrivers.com/1/1176/1176878.htm</guid>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 +0800</pubDate>
-      <description>快科技：雷军发海报提醒距离售价调整仅剩最后3天：2026年12月31日24点前下定仍享38.99万元起售价，2027年1月1日0点起涨至40.99万元起，上涨2万元。</description>
+      <title>小米澎湃 OS 4 Beta 第二期明年 1 月 4 日结束内测招募，涵盖小米 18 系列、REDMI K100 等机型</title>
+      <link>https://www.ithome.com/1/049/970.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/049/970.htm</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0800</pubDate>
+      <description>IT之家：小米社区公告，Beta 第二期招募将于 2027 年 1 月 4 日 14 点截止，覆盖小米 18 系列、REDMI K100 系列及小米平板 9 系列共 10 款设备；Beta 期间暂不支持回退正式版。</description>
     </item>
     <item>
-      <title>REDMI K200参数提前曝光：7英寸2K 185Hz屏、骁龙8E5、万级大电池</title>
-      <link>https://news.mydrivers.com/1/1176/1176756.htm</link>
-      <guid isPermaLink="true">https://news.mydrivers.com/1/1176/1176756.htm</guid>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 +0800</pubDate>
-      <description>快科技：博主数码闲聊站曝光一款REDMI神秘新机，网友猜测为下一代旗舰K200标准版，预计2027年下半年登场；参数系爆料，尚未获官方确认。</description>
+      <title>169 元起：小米无线领夹麦克风 1 月 4 日开启众筹，主打轻巧机身、三挡 AI 降噪</title>
+      <link>https://www.ithome.com/1/049/670.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/049/670.htm</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0800</pubDate>
+      <description>IT之家：已上架有品平台，一发一收 169 元起，发射器不到 10g，支持三挡 AI 降噪、48kHz/24Bit 采样、最远 400 米连接，单次续航 12 小时、综合续航 36 小时。</description>
     </item>
     <item>
-      <title>小米之家武汉城市旗舰店「小米咖啡店」首次亮相，限时推出热干面风味拿铁</title>
-      <link>https://news.qq.com/rain/a/20261229A0GEL200</link>
-      <guid isPermaLink="true">https://news.qq.com/rain/a/20261229A0GEL200</guid>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 +0800</pubDate>
-      <description>极目新闻：12月28日至30日，小米之家武汉光谷万象天地城市旗舰店2层小米咖啡店限时推出热干面风味拿铁，只兑换不售卖，并提供限定版「梅开鹤舞」拉花。</description>
+      <title>小米米家智能净烟机 3 正式开售：新增燃气浓度监测，国补到手价 2249.1 元</title>
+      <link>https://www.ithome.com/1/049/499.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/049/499.htm</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0800</pubDate>
+      <description>IT之家：12 月 30 日 20 时开售，建议零售价 3299 元、新品到手价 2499 元，叠加国补不高于 2249.1 元；搭载三重净烟专利与 14m/s 风速，新增燃气泄漏提醒与米家 App 远程通知。</description>
+    </item>
+    <item>
+      <title>消息称小米与徕卡持续深度合作，其它头部手机厂商也在研究类似「传奇一瞬」方案</title>
+      <link>https://www.ithome.com/1/049/920.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/049/920.htm</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0800</pubDate>
+      <description>IT之家：博主 @数码闲聊站 称小米与徕卡持续深化合作，除直出光学质感外 AI 影像大模型也是发力方向；“传奇一瞬”由小米 18 Pro 系列首发、12 月下放至小米 18 标准版，口碑良好。属爆料信息，未获官方确认。</description>
+    </item>
+    <item>
+      <title>飞牛 NAS 新支持小米米家设备接入苹果家庭，可用 iPhone 家庭 App 与 Siri 原生控制</title>
+      <link>https://www.ithome.com/1/050/033.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/050/033.htm</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0800</pubDate>
+      <description>IT之家：飞牛 fnOS 推出「家联 HomeLink」应用，无需 Home Assistant 即可将受支持的米家开关插座、传感器、灯具、窗帘、空调等设备同步至苹果家庭，配合苹果家庭中枢可实现远程控制。</description>
     </item>
   </channel>
 </rss>
