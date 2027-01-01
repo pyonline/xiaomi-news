@@ -6,63 +6,77 @@
     <atom:link href="https://pyonline.github.io/xiaomi-news/rss.xml" rel="self" type="application/rss+xml"/>
     <description>每日自动聚合的小米（Xiaomi）最新新闻</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 +0800</lastBuildDate>
     <generator>xiaomi-news skill</generator>
     <item>
-      <title>小米 SU7 与极氪 007 对撞案二审落槌：百万粉汽车博主被判刑一年八个月，并处罚金十万元</title>
-      <link>https://www.ithome.com/1/050/079.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/050/079.htm</guid>
+      <title>雷军率先“交卷”：2026年小米汽车全年交付量超43万台，SU7薰衣草紫2月28日前限时免费</title>
+      <link>https://www.ithome.com/1/050/683.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/050/683.htm</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0800</pubDate>
+      <description>IT之家：雷军新年第一天在微博汇报，2026年小米汽车全年交付超过43万台；同期上线的小米SU7年度限定色“薰衣草紫”价值7000元，2月28日前限时免费。</description>
+    </item>
+    <item>
+      <title>小米SU7年度限定色“薰衣草紫”正式上线，2027年1月1日0点开售</title>
+      <link>https://www.ithome.com/1/050/658.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/050/658.htm</guid>
       <pubDate>Thu, 31 Dec 2026 00:00:00 +0800</pubDate>
-      <description>IT之家 / 观察者网：北京司法机关消息，高某损害小米汽车商品声誉案二审维持一审原判。法院查明其团队隐瞒小米 SU7 小电瓶电源线在碰撞前被人为拆装的事实，并使用被叉车损坏的小电瓶照片，宣称 eCall 紧急呼叫失效。</description>
+      <description>IT之家：雷军宣布新一代小米SU7年度限定色“薰衣草紫”正式上线，将于2027年1月1日0点开售，比现有霞光紫更淡，并搭配同色系光环轮毂。</description>
     </item>
     <item>
-      <title>小米发布 Xiaomi-Robotics-2 通用机器人基座模型：开放场景 200+ 任务零样本泛化，雷军宣布近期全面开源</title>
-      <link>https://www.ithome.com/1/049/685.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/049/685.htm</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0800</pubDate>
-      <description>IT之家：小米新一代通用机器人基座模型号称国内首个“真实场景开箱即用”具身模型，一套权重在未见过的环境完成 200+ 开放任务；在小米汽车超级工厂连续 20 小时折叠 3294 个料箱，家庭场景自主完成超 25 分钟衣物送洗收纳；RoboCasa365 平均任务成功率 69.2% 位列 Non-agentic 组第一。雷军宣布近期全面开源该模型。</description>
+      <title>小米澎程新内饰“砂陶米/摩卡棕双色”1月1日0点上线，N70/N90全系可选</title>
+      <link>https://www.ithome.com/1/050/092.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/050/092.htm</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0800</pubDate>
+      <description>IT之家：雷军晒出小米澎程系列新增砂陶米与摩卡棕双色搭配内饰，采用上下分区双色设计、座椅菱形绗缝，2027年1月1日0点正式上线，全系车型可选。</description>
     </item>
     <item>
-      <title>小米推出 1199 元米家智能除湿机 25L：一天除湿 25 升，能效高于国标 56%</title>
-      <link>https://www.ithome.com/1/049/872.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/049/872.htm</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0800</pubDate>
-      <description>IT之家：建议零售价 1599 元、众筹价 1199 元，适用 50 平方米，搭载松下双转子压缩机与 C 型热交换器，睡眠模式低至 33.2dB(A)，4.5L 水箱并支持排水管持续运行与米家 App 控制。</description>
+      <title>小米澎程2027年1-2月限时权益公布：珍珠白车漆、砂陶米/摩卡棕双色内饰等免费送</title>
+      <link>https://www.ithome.com/1/050/636.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/050/636.htm</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0800</pubDate>
+      <description>IT之家：雷军预告小米澎程2027年新年购车权益，1月1日至2月28日期间锁单用户可享珍珠白车漆、砂陶米/摩卡棕双色内饰等三大免费选装福利。</description>
     </item>
     <item>
-      <title>小米澎湃 OS 4 Beta 第二期明年 1 月 4 日结束内测招募，涵盖小米 18 系列、REDMI K100 等机型</title>
-      <link>https://www.ithome.com/1/049/970.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/049/970.htm</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0800</pubDate>
-      <description>IT之家：小米社区公告，Beta 第二期招募将于 2027 年 1 月 4 日 14 点截止，覆盖小米 18 系列、REDMI K100 系列及小米平板 9 系列共 10 款设备；Beta 期间暂不支持回退正式版。</description>
+      <title>卢伟冰发文告别2026：Q3是从业以来最难一季，2027年内存仍将涨价，AIoT连接超12亿</title>
+      <link>https://www.ithome.com/1/050/145.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/050/145.htm</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0800</pubDate>
+      <description>IT之家：卢伟冰发布2026年终总结，称AI带动内存需求暴涨、成本急剧上升使Q3压力史无前例；回顾玄戒三芯齐发、MiMo-V2.6-Pro登顶及Xiaomi-Robotics-2发布，AIoT平台全球设备连接数已超12亿，2027年重点关注内存价格、AI应用与生态体验。</description>
     </item>
     <item>
-      <title>169 元起：小米无线领夹麦克风 1 月 4 日开启众筹，主打轻巧机身、三挡 AI 降噪</title>
-      <link>https://www.ithome.com/1/049/670.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/049/670.htm</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0800</pubDate>
-      <description>IT之家：已上架有品平台，一发一收 169 元起，发射器不到 10g，支持三挡 AI 降噪、48kHz/24Bit 采样、最远 400 米连接，单次续航 12 小时、综合续航 36 小时。</description>
+      <title>小米大家电已建成千人研发团队、2万平方米实验中心，多项技术达国际领先水平</title>
+      <link>https://news.mydrivers.com/1/1177/1177426.htm</link>
+      <guid isPermaLink="true">https://news.mydrivers.com/1/1177/1177426.htm</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0800</pubDate>
+      <description>快科技：小米集团大家电部总经理单联瑜发布2026年度总结：团队迁至武汉五年来从20余人发展成千人研发团队，建成2万平方米实验中心与103间实验室，自研测试覆盖率90%，空调、冰箱、洗衣机多项技术获国际发明展金奖。</description>
     </item>
     <item>
-      <title>小米米家智能净烟机 3 正式开售：新增燃气浓度监测，国补到手价 2249.1 元</title>
-      <link>https://www.ithome.com/1/049/499.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/049/499.htm</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0800</pubDate>
-      <description>IT之家：12 月 30 日 20 时开售，建议零售价 3299 元、新品到手价 2499 元，叠加国补不高于 2249.1 元；搭载三重净烟专利与 14m/s 风速，新增燃气泄漏提醒与米家 App 远程通知。</description>
+      <title>单联瑜回应25亿元自建武汉家电工厂：关键工序100%在线全检、12万数据采集点</title>
+      <link>https://news.mydrivers.com/1/1177/1177409.htm</link>
+      <guid isPermaLink="true">https://news.mydrivers.com/1/1177/1177409.htm</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0800</pubDate>
+      <description>快科技：单联瑜在年度总结中回应斥资25亿元自建家电工厂的原因是为品质，武汉智能工厂部署12万个数据采集点、130多套AI视觉检测设备，关键工序100%在线全检，产品一次性合格率提升至99.98%。</description>
     </item>
     <item>
-      <title>消息称小米与徕卡持续深度合作，其它头部手机厂商也在研究类似「传奇一瞬」方案</title>
-      <link>https://www.ithome.com/1/049/920.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/049/920.htm</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0800</pubDate>
-      <description>IT之家：博主 @数码闲聊站 称小米与徕卡持续深化合作，除直出光学质感外 AI 影像大模型也是发力方向；“传奇一瞬”由小米 18 Pro 系列首发、12 月下放至小米 18 标准版，口碑良好。属爆料信息，未获官方确认。</description>
+      <title>曝小米18、18 Pro、18 Pro Max将推“新年红”配色，春节前上线（博主爆料）</title>
+      <link>https://www.ithome.com/1/050/178.htm</link>
+      <guid isPermaLink="true">https://www.ithome.com/1/050/178.htm</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0800</pubDate>
+      <description>IT之家：数码博主@数码闲聊站爆料某厂“中杯/大杯/大大杯”红色版机型将在2027年春节前上线，网友猜测对应小米18系列；该消息尚未获小米官方确认。</description>
     </item>
     <item>
-      <title>飞牛 NAS 新支持小米米家设备接入苹果家庭，可用 iPhone 家庭 App 与 Siri 原生控制</title>
-      <link>https://www.ithome.com/1/050/033.htm</link>
-      <guid isPermaLink="true">https://www.ithome.com/1/050/033.htm</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0800</pubDate>
-      <description>IT之家：飞牛 fnOS 推出「家联 HomeLink」应用，无需 Home Assistant 即可将受支持的米家开关插座、传感器、灯具、窗帘、空调等设备同步至苹果家庭，配合苹果家庭中枢可实现远程控制。</description>
+      <title>现场人山人海：小米全国首家城市旗舰店武汉光谷万象天地店正式开业，面积超1800平</title>
+      <link>https://news.mydrivers.com/1/1177/1177332.htm</link>
+      <guid isPermaLink="true">https://news.mydrivers.com/1/1177/1177332.htm</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0800</pubDate>
+      <description>快科技：12月31日，小米全国首家城市旗舰店——小米之家旗舰店·武汉光谷万象天地店正式开业，面积超1800平方米，开业当天千名顾客到店，同步推出限时特调热干面风味拿铁。</description>
+    </item>
+    <item>
+      <title>手机国补退场在即，华为、小米等国产手机纷纷降价促销承接换机需求</title>
+      <link>https://news.mydrivers.com/1/1177/1177344.htm</link>
+      <guid isPermaLink="true">https://news.mydrivers.com/1/1177/1177344.htm</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0800</pubDate>
+      <description>快科技：随着手机退出2027年全国统一购新补贴范围，小米、华为、OPPO、vivo等品牌近期通过官方降价和渠道优惠承接消费者换机需求。</description>
     </item>
   </channel>
 </rss>
